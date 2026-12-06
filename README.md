@@ -1,4 +1,16 @@
-<h2 data-importer="text" align="left">hello. <br /> </h2>
+<h2 data-importer="text" align="left">Hey, I'm Vansh 👋
+
+Beginner Developer | Tech Enthusiast
+
+Learning Data Structures & Algorithms (DSA)
+
+Exploring Web Development
+
+Building projects and turning ideas into reality
+
+Exploring AI-based development and AI-powered coding
+
+Learning new technologies and improving every day. <br /> </h2>
 
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,discord,html,instagram,linkedin,pr,py&perline=5)](https://skillicons.dev)
 
