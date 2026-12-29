@@ -11,7 +11,7 @@
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,discord,html,instagram,linkedin,pr,py&perline=5)](https://skillicons.dev)
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=1vansh.1vansh" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=vansh77-glitch.vansh77-glitch" />
 </div>
 
 <div align="left">
