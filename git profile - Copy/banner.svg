@@ -1,112 +1,50 @@
-<svg width="1200" height="240" viewBox="0 0 1200 240" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#05070d"/>
-      <stop offset="50%" stop-color="#0b1220"/>
-      <stop offset="100%" stop-color="#05070d"/>
-    </linearGradient>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<defs>
+  <linearGradient id="n" gradientUnits="userSpaceOnUse" x1="0" x2="300" spreadMethod="reflect">
+    <stop offset="0" stop-color="#7c5cff"/><stop offset=".45" stop-color="#2be4ff"/>
+    <stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#ff5cc8"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="600 0" dur="3s" repeatCount="indefinite"/>
+  </linearGradient>
+  <radialGradient id="a"><stop offset="0" stop-color="#7c3cff" stop-opacity=".6"/><stop offset="1" stop-color="#7c3cff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="b"><stop offset="0" stop-color="#00d9ff" stop-opacity=".45"/><stop offset="1" stop-color="#00d9ff" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect width="1200" height="340" rx="18"/></clipPath>
+  <clipPath id="t0"><rect x="715" y="100" height="28" width="0"><animate attributeName="width" values="0;0;410;410;0" keyTimes="0;0.05;0.15;0.96;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+  <clipPath id="t1"><rect x="715" y="130" height="28" width="0"><animate attributeName="width" values="0;0;410;410;0" keyTimes="0;0.16;0.26;0.96;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+  <clipPath id="t2"><rect x="715" y="160" height="28" width="0"><animate attributeName="width" values="0;0;410;410;0" keyTimes="0;0.27;0.37;0.96;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+  <clipPath id="t3"><rect x="715" y="190" height="28" width="0"><animate attributeName="width" values="0;0;410;410;0" keyTimes="0;0.38;0.48;0.96;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+  <clipPath id="t4"><rect x="715" y="220" height="28" width="0"><animate attributeName="width" values="0;0;410;410;0" keyTimes="0;0.49;0.59;0.96;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+  <clipPath id="t5"><rect x="715" y="250" height="28" width="0"><animate attributeName="width" values="0;0;410;410;0" keyTimes="0;0.60;0.70;0.96;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
 
-    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00e5ff"/>
-      <stop offset="50%" stop-color="#7b2ff7"/>
-      <stop offset="100%" stop-color="#00e5ff"/>
-    </linearGradient>
+<g clip-path="url(#c)">
+  <rect width="1200" height="340" fill="#070a1a"/>
+  <ellipse cx="150" cy="40" rx="380" ry="220" fill="url(#a)"><animate attributeName="cx" values="150;330;150" dur="9s" repeatCount="indefinite"/></ellipse>
+  <ellipse cx="650" cy="330" rx="380" ry="220" fill="url(#b)"><animate attributeName="cx" values="650;830;650" dur="12s" repeatCount="indefinite"/></ellipse>
+  <ellipse cx="1100" cy="60" rx="380" ry="220" fill="url(#a)"><animate attributeName="cx" values="1100;1280;1100" dur="11s" repeatCount="indefinite"/></ellipse>
 
-    <linearGradient id="ringGrad2" x1="100%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#7b2ff7"/>
-      <stop offset="50%" stop-color="#00e5ff"/>
-      <stop offset="100%" stop-color="#7b2ff7"/>
-    </linearGradient>
-
-    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.9"/>
-      <stop offset="40%" stop-color="#7b2ff7" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="14"/>
-    </filter>
-
-    <!-- Perspective floor grid -->
-    <pattern id="floorGrid" width="60" height="30" patternUnits="userSpaceOnUse">
-      <path d="M 60 0 L 0 0 0 30" fill="none" stroke="#16324f" stroke-width="0.7"/>
-    </pattern>
-  </defs>
-
-  <!-- Background -->
-  <rect width="1200" height="240" fill="url(#bg)"/>
-
-  <!-- Perspective floor -->
-  <g transform="translate(0, 150) skewX(-35)">
-    <rect x="-200" y="0" width="1600" height="120" fill="url(#floorGrid)" opacity="0.35"/>
+  <g fill="#fff">
+    <circle cx="90" cy="30" r="1.5"/><circle cx="260" cy="60" r="2"/><circle cx="420" cy="35" r="1.5"/>
+    <circle cx="510" cy="130" r="2"/><circle cx="620" cy="55" r="1.5"/><circle cx="560" cy="240" r="1.5"/>
+    <circle cx="640" cy="310" r="2"/><circle cx="420" cy="320" r="1.5"/><circle cx="30" cy="180" r="2"/>
+    <circle cx="880" cy="25" r="1.5"/><circle cx="1165" cy="150" r="2"/><circle cx="1010" cy="315" r="1.5"/>
+    <animate attributeName="opacity" values=".2;1;.2" dur="2.5s" repeatCount="indefinite"/>
   </g>
 
-  <!-- Ambient glow behind ring -->
-  <ellipse cx="330" cy="120" rx="190" ry="90" fill="url(#coreGlow)" filter="url(#softGlow)" opacity="0.75"/>
+  <text x="60" y="100" font-size="28" fill="#cdd6ff">Hi, I’m</text>
+  <text x="54" y="208" font-size="120" font-weight="900" fill="url(#n)">VANSH</text>
+  <text x="60" y="256" font-size="23" fill="#fff">Developer • C++ • Web • AI</text>
+  <text x="60" y="292" font-size="18" fill="#9fb0e0">Turning ideas into working projects, one commit at a time.</text>
 
-  <!-- 3D Wireframe Rings (stacked ellipses + rotated for depth) -->
-  <g filter="url(#glow)">
-    <!-- outer back ring -->
-    <ellipse cx="330" cy="120" rx="170" ry="78" fill="none" stroke="url(#ringGrad)" stroke-width="2.5" opacity="0.35" transform="rotate(-12 330 120)"/>
-    <!-- middle rings -->
-    <ellipse cx="330" cy="120" rx="145" ry="66" fill="none" stroke="url(#ringGrad2)" stroke-width="2" opacity="0.6" transform="rotate(8 330 120)"/>
-    <ellipse cx="330" cy="120" rx="120" ry="55" fill="none" stroke="url(#ringGrad)" stroke-width="2" opacity="0.85" transform="rotate(-6 330 120)"/>
-    <!-- inner bright ring -->
-    <ellipse cx="330" cy="120" rx="90" ry="40" fill="none" stroke="#00e5ff" stroke-width="2.5" opacity="1"/>
-    <!-- vertical cross wireframe -->
-    <ellipse cx="330" cy="120" rx="60" ry="95" fill="none" stroke="#7b2ff7" stroke-width="1.2" opacity="0.45" transform="rotate(15 330 120)"/>
-    <ellipse cx="330" cy="120" rx="95" ry="35" fill="none" stroke="#00e5ff" stroke-width="1" opacity="0.5" transform="rotate(30 330 120)"/>
+  <rect x="690" y="50" width="450" height="240" rx="14" fill="#0b1026" fill-opacity=".85" stroke="url(#n)" stroke-width="2"/>
+  <circle cx="715" cy="75" r="6" fill="#ff5f57"/><circle cx="737" cy="75" r="6" fill="#febc2e"/><circle cx="759" cy="75" r="6" fill="#28c840"/>
+
+  <g font-family="Consolas,monospace" font-size="18" fill="#dbe4ff">
+    <text x="715" y="120" clip-path="url(#t0)">#include &lt;iostream&gt;</text>
+    <text x="715" y="150" clip-path="url(#t1)">int main() {</text>
+    <text x="735" y="180" clip-path="url(#t2)">std::cout &lt;&lt; "Learning DSA\n";</text>
+    <text x="735" y="210" clip-path="url(#t3)">std::cout &lt;&lt; "Exploring Web Dev\n";</text>
+    <text x="735" y="240" clip-path="url(#t4)">std::cout &lt;&lt; "Building with AI";</text>
+    <text x="715" y="270" clip-path="url(#t5)">}</text>
   </g>
-
-  <!-- Connecting wireframe lines (3D mesh feel) -->
-  <g stroke="#00e5ff" stroke-width="0.8" opacity="0.35" fill="none">
-    <path d="M 180 90 L 480 90"/>
-    <path d="M 190 150 L 470 150"/>
-    <path d="M 210 60 L 450 180"/>
-    <path d="M 210 180 L 450 60"/>
-  </g>
-
-  <!-- Core bright point -->
-  <circle cx="330" cy="120" r="5" fill="#ffffff" filter="url(#glow)"/>
-  <circle cx="330" cy="120" r="12" fill="#00e5ff" opacity="0.25" filter="url(#softGlow)"/>
-
-  <!-- HUD corner brackets -->
-  <g stroke="#00e5ff" stroke-width="2.5" fill="none">
-    <path d="M 24 24 L 70 24 M 24 24 L 24 70"/>
-    <path d="M 1176 216 L 1130 216 M 1176 216 L 1176 170"/>
-  </g>
-  <g stroke="#7b2ff7" stroke-width="2.5" fill="none">
-    <path d="M 1176 24 L 1130 24 M 1176 24 L 1176 70"/>
-    <path d="M 24 216 L 70 216 M 24 216 L 24 170"/>
-  </g>
-
-  <!-- Text block (right side, 3D shadow) -->
-  <g font-family="monospace">
-    <text x="610" y="98" fill="#000000" opacity="0.6" font-size="48" font-weight="bold">Hi, I'm Vansh</text>
-    <text x="606" y="94" fill="#ffffff" font-size="48" font-weight="bold">Hi, I'm Vansh</text>
-
-    <text x="610" y="138" fill="#000000" opacity="0.5" font-size="18" letter-spacing="4">DEVELOPER • C++ • WEB • AI</text>
-    <text x="606" y="134" fill="#00e5ff" font-size="18" letter-spacing="4">DEVELOPER • C++ • WEB • AI</text>
-
-    <text x="606" y="168" fill="#8aa0c0" font-size="13" letter-spacing="2">BUILDING • LEARNING • EXPLORING</text>
-  </g>
-
-  <!-- Scanline overlay for tech feel -->
-  <g opacity="0.08">
-    <rect width="1200" height="2" y="20" fill="#00e5ff"/>
-    <rect width="1200" height="2" y="60" fill="#00e5ff"/>
-    <rect width="1200" height="2" y="100" fill="#00e5ff"/>
-    <rect width="1200" height="2" y="140" fill="#00e5ff"/>
-    <rect width="1200" height="2" y="180" fill="#00e5ff"/>
-    <rect width="1200" height="2" y="220" fill="#00e5ff"/>
-  </g>
+</g>
 </svg>
