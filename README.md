@@ -1,51 +1,35 @@
-<h2 data-importer="text" align="left">Hey, I'm Vansh 👋
-
-Beginner Developer | Tech Enthusiast
-
-Learning Data Structures & Algorithms (DSA)
-
-Exploring Web Development
-
-Building projects and turning ideas into reality
-
-Exploring AI-based development and AI-powered coding
-
-Learning new technologies and improving every day. <br /> </h2>
+<h2 align="left">
+  Hey, I'm Vansh 👋<br><br>
+  Beginner Developer | Tech Enthusiast<br><br>
+  Learning Data Structures & Algorithms (DSA)<br><br>
+  Exploring Web Development<br><br>
+  Building projects and turning ideas into reality<br><br>
+  Exploring AI-based development and AI-powered coding<br><br>
+  Learning new technologies and improving every day.
+</h2>
 
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,discord,html,instagram,linkedin,pr,py&perline=5)](https://skillicons.dev)
 
-
-###
-
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=1vansh.1vansh&"  />
-</div>
-
-###
-
-<div data-importer="socials" align="left">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="52" height="40" alt="telegram logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-</div>
-
-###
-
-<img data-importer="image" align="right" height="202" src="https://www.image2url.com/r2/default/gifs/1785060129362-f2c02a6a-fc4a-4702-afc5-0ffd5bc379c2.gif"  />
-
-###
-
-<div data-importer="image" align="center">
-  <img data-importer="image" height="200" src="https://www.image2url.com/r2/default/gifs/1785062150042-85531bc2-7d74-4562-a064-35efd2762603.gif"  />
-</div>
-
-###
-
-<br clear="both">
-
-<br clear="both">
 <div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=1vansh.1vansh" />
+</div>
 
-![Snake animation](https://github.com/vansh77-glitch/vansh77-glitch/blob/output/github-contribution-grid-snake.svg)
+<div align="left">
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="YouTube logo" />
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="Discord logo" />
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn logo" />
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="52" height="40" alt="Telegram logo" />
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Gmail logo" />
+</div>
+
+<img align="right" height="202" src="./git%20profile%20-%20Copy/Video%20Project%206%20%281%29%20%281%29.gif" />
+
+<div align="center">
+  <img height="200" src="./git%20profile%20-%20Copy/Video%20Project%206%20%281%29.gif" />
+</div>
+
+<br clear="both">
+
+<div align="center">
+  <img src="https://github.com/vansh77-glitch/vansh77-glitch/blob/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+</div>
