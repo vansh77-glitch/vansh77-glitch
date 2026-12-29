@@ -32,6 +32,16 @@
     </td>
   </tr>
 </table>
+<h2 align="left">GitHub Stats</h2>
+
+<div align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vansh77-glitch&theme=tokyonight" alt="GitHub Profile Summary" />
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vansh77-glitch&theme=tokyonight&utcOffset=5.5" alt="Productive Time" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vansh77-glitch&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+</div>
+
+
 <h2 align="left">LeetCode Stats</h2>
 
 <div align="left">
