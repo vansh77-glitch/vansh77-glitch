@@ -34,5 +34,5 @@
 </table>
 
 <div align="center">
-  <img src="https://github.com/vansh77-glitch/vansh77-glitch/blob/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+  <img src="https://raw.githubusercontent.com/vansh77-glitch/vansh77-glitch/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 </div>
