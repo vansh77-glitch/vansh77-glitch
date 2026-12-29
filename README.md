@@ -6,9 +6,9 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Developer-1f2937?style=for-the-badge&logo=code&logoColor=white" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
 <p align="center">
@@ -18,13 +18,16 @@
 <h3 align="center">Stack</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,html,js,git,vscode&perline=7" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,html,css&perline=5" />
 </p>
 
 <h3 align="center">Learning</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,linux&perline=6" />
+  <img src="https://skillicons.dev/icons?i=js,react,pytorch,tensorflow&perline=4" />
+  <br/>
+  <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
 </p>
 
 <div align="center">
