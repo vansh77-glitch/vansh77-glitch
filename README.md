@@ -32,6 +32,11 @@
     </td>
   </tr>
 </table>
+<h2 align="left">LeetCode Stats</h2>
+
+<div align="left">
+  <img src="https://leetcard.jacoblin.cool/vansh__1737?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
+</div>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/vansh77-glitch/vansh77-glitch/output/github-contribution-grid-snake.svg" alt="Snake animation" />
