@@ -22,12 +22,11 @@
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Gmail logo" />
 </div>
 
-<div align="center">
   <img height="200" src="./git%20profile%20-%20Copy/Video%20Project%206%20%281%29.gif" />
-</div>
-
+  
+<div align="center">
 <img align="right" height="202" src="./git%20profile%20-%20Copy/Video%20Project%206%20%281%29%20%281%29.gif" />
-
+</div>
 <br clear="both">
 
 <div align="center">
