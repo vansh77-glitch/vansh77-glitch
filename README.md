@@ -1,6 +1,12 @@
+<!-- ================= BANNER ================= -->
+<div align="center">
+  <img src="./git%20profile%20-%20Copy/banner.svg" alt="Vansh Banner" width="100%" />
+</div>
+
+<!-- ================= INTRO ================= -->
 <p align="center">
-  Hey, I'm <b>Vansh</b> 👋<br/>
-  Developer • C++ • Web • AI
+  <i>Developer • C++ • Web • AI</i><br/>
+  Turning ideas into working projects, one commit at a time.
 </p>
 
 <p align="center">
@@ -11,16 +17,21 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
+<!-- ================= ABOUT ================= -->
+<h3 align="center">About</h3>
+
 <p align="center">
-  Learning Data Structures & Algorithms • Exploring Web Development • Building with AI
+  Learning DSA &nbsp;•&nbsp; Exploring Web Development &nbsp;•&nbsp; Building with AI
 </p>
 
+<!-- ================= STACK ================= -->
 <h3 align="center">Stack</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,c,python,html,css&perline=5" />
 </p>
 
+<!-- ================= LEARNING ================= -->
 <h3 align="center">Learning</h3>
 
 <p align="center">
@@ -30,10 +41,12 @@
   <img src="https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
 </p>
 
+<!-- ================= VISITORS ================= -->
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=vansh77-glitch.vansh77-glitch" />
 </div>
 
+<!-- ================= GIFS ================= -->
 <table>
   <tr>
     <td align="left">
@@ -45,6 +58,7 @@
   </tr>
 </table>
 
+<!-- ================= GITHUB STATS ================= -->
 <h2 align="left">GitHub Stats</h2>
 
 <div align="left">
@@ -53,12 +67,14 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=vansh77-glitch&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </div>
 
+<!-- ================= LEETCODE ================= -->
 <h2 align="left">LeetCode Stats</h2>
 
 <div align="left">
   <img src="https://leetcard.jacoblin.cool/vansh__1737?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
 </div>
 
+<!-- ================= SNAKE ================= -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/vansh77-glitch/vansh77-glitch/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 </div>
